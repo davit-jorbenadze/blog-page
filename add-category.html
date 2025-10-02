@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Multipage Blog Website</title>
+    <!-- costom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- icon scout cdn -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <!-- google fonts (montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+        <nav>
+        <div class="container nav__container">
+            <a href="index.html" class="nav__logo">EGATOR</a>
+            <ul class="nav__items">
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sighin.html">Sighin</a></li>
+                <li class="nav__profile">
+                    <div class="avatar">
+                        <img src="./images/avatar1.jpg" alt="">
+                    </div>
+                    <ul>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+                <button id="open__nav-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" id="menu">
+                    <g id="Page-1" fill="none" fill-rule="evenodd" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <g id="Artboard" stroke="#000" stroke-width="2" transform="translate(-1629 -1753)">
+                    <g id="menu" transform="translate(1630 1754)">
+                    <path id="Shape" d="M0 6h18M0 0h18M0 12h18"></path>
+                    </g>
+                    </g>
+                    </g>
+                    </svg>
+                </button>
+                    <button id="close__nav-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" id="close">
+                        <path d="M10.05 23.95a1 1 0 0 0 1.414 0L17 18.414l5.536 5.536a1 1 0 0 0 1.414-1.414L18.414 17l5.536-5.536a1 1 0 0 0-1.414-1.414L17 15.586l-5.536-5.536a1 1 0 0 0-1.414 1.414L15.586 17l-5.536 5.536a1 1 0 0 0 0 1.414z"></path>
+                        </svg>
+                    </button>
+        </div>
+    </nav>
+
+
+    <section class="form__section">
+        <div class="container form__section-container">
+            <h2>Add Category</h2>
+            <div class="alert__message error">
+                <p>This Is An Error Messige</p>
+            </div>
+            <form action="" enctype="multipart/form-data">
+                <input type="text" placeholder="Title">
+                <select>
+                    <option value="1">Travel</option>
+                    <option value="1">Art</option>
+                    <option value="1">Science & Technology</option>
+                    <option value="1">Travel</option>
+                    <option value="1">Travel</option>
+                    <option value="1">Travel</option>
+                </select>
+                <textarea rows="10" placeholder="Body"></textarea>
+                    <div class="form__control">
+                        <input type="checkbox" id="is_featured" checked>
+                        <label for="is_featured">Featured</label>
+                    </div>
+                    <div class="form__control">
+                        <label for="thumbnail">Add Thumbnail</label>
+                        <input type="file" id="thumbnail">
+                    </div>
+                <button type="submit" class="btn">Add Post</button>
+            </form>
+        </div>
+    </section>
+
+
+
+        <!-- ========================================= FOOTER ===================================== -->
+
+    <footer>
+        <div class="footer__social">
+            <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1756" viewBox="5.368 13.434 53.9 37.855" id="youtube">
+                <path fill="#FFF" d="M41.272 31.81c-4.942-2.641-9.674-5.069-14.511-7.604v15.165c5.09-2.767 10.455-5.301 14.532-7.561h-.021z"></path>
+                <path fill="#E8E0E0" d="M41.272 31.81c-4.942-2.641-14.511-7.604-14.511-7.604l12.758 8.575c.001 0-2.324 1.289 1.753-.971z"></path>
+                <path fill="#CD201F" d="M27.691 51.242c-10.265-.189-13.771-.359-15.926-.803-1.458-.295-2.725-.95-3.654-1.9-.718-.719-1.289-1.816-1.732-3.338-.38-1.268-.528-2.323-.739-4.9-.323-5.816-.4-10.571 0-15.884.33-2.934.49-6.417 2.682-8.449 1.035-.951 2.239-1.563 3.591-1.816 2.112-.401 11.11-.718 20.425-.718 9.294 0 18.312.317 20.426.718 1.689.317 3.273 1.267 4.203 2.492 2 3.146 2.035 7.058 2.238 10.118.084 1.458.084 9.737 0 11.195-.316 4.836-.57 6.547-1.288 8.321-.444 1.12-.823 1.711-1.479 2.366a7.085 7.085 0 0 1-3.76 1.922c-8.883.668-16.426.813-24.987.676zM41.294 31.81c-4.942-2.641-9.674-5.09-14.511-7.625v15.166c5.09-2.767 10.456-5.302 14.532-7.562l-.021.021z"></path>
+                </svg>
+            </a>
+            <a href=""><svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" viewBox="0 0 24 24" id="facebook-logo">
+                <path fill="#3b5999" d="m21 0h-18c-1.655 0-3 1.345-3 3v18c0 1.654 1.345 3 3 3h18c1.654 0 3-1.346 3-3v-18c0-1.655-1.346-3-3-3z"></path>
+                <path fill="#fff" d="m16.5 12v-3c0-.828.672-.75 1.5-.75h1.5v-3.75h-3c-2.486 0-4.5 2.014-4.5 4.5v3h-3v3.75h3v8.25h4.5v-8.25h2.25l1.5-3.75z"></path>
+            </svg>
+            </a>
+            <a href=""><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" id="instagram">
+                <defs>
+                    <clipPath id="b">
+                    <circle cx="64" cy="-99" r="64" fill="none"></circle>
+                    </clipPath>
+                    <clipPath id="c">
+                    <path fill="none" d="M64 128a64 64 0 1 1 64-64 64.07 64.07 0 0 1-64 64ZM64 8a56 56 0 1 0 56 56A56.06 56.06 0 0 0 64 8Z"></path>
+                    </clipPath>
+                    <clipPath id="e">
+                    <path fill="none" d="M64 48a16 16 0 1 0 16 16 16 16 0 0 0-16-16Zm0 24a8 8 0 1 1 8-8 8 8 0 0 1-8 8Z"></path>
+                    </clipPath>
+                    <clipPath id="f">
+                    <path fill="none" d="M84 100H44a16 16 0 0 1-16-16V44a16 16 0 0 1 16-16h40a16 16 0 0 1 16 16v40a16 16 0 0 1-16 16ZM44 36a8 8 0 0 0-8 8v40a8 8 0 0 0 8 8h40a8 8 0 0 0 8-8V44a8 8 0 0 0-8-8Z"></path>
+                    </clipPath>
+                    <clipPath id="g">
+                    <circle cx="82" cy="46" r="5" fill="none"></circle>
+                    </clipPath>
+                    <clipPath id="i">
+                    <circle cx="82" cy="-280" r="5" fill="none"></circle>
+                    </clipPath>
+                    <radialGradient id="a" cx="27.5" cy="-41.5" r="137.5" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#ffd676"></stop>
+                    <stop offset=".25" stop-color="#f2a454"></stop>
+                    <stop offset=".38" stop-color="#f05c3c"></stop>
+                    <stop offset=".7" stop-color="#c22f86"></stop>
+                    <stop offset=".96" stop-color="#6666ad"></stop>
+                    <stop offset=".99" stop-color="#5c6cb2"></stop>
+                    </radialGradient>
+                    <radialGradient xlink:href="#a" id="d" cx="27.5" cy="121.5" r="148.5"></radialGradient>
+                    <radialGradient xlink:href="#a" id="h" cx="13.87" cy="140.38" r="185.63"></radialGradient>
+                    <radialGradient xlink:href="#a" id="j" cx="13.87" cy="-185.62" r="185.63"></radialGradient>
+                </defs>
+                <g clip-path="url(#b)">
+                    <circle cx="27.5" cy="-41.5" r="137.5" fill="url(#a)"></circle>
+                </g>
+                <g clip-path="url(#c)">
+                    <circle cx="27.5" cy="121.5" r="148.5" fill="url(#d)"></circle>
+                </g>
+                <g clip-path="url(#e)">
+                    <circle cx="27.5" cy="121.5" r="148.5" fill="url(#d)"></circle>
+                </g>
+                <g clip-path="url(#f)">
+                    <circle cx="27.5" cy="121.5" r="148.5" fill="url(#d)"></circle>
+                </g>
+                <g clip-path="url(#g)">
+                    <circle cx="13.87" cy="140.38" r="185.63" fill="url(#h)"></circle>
+                </g>
+                <g clip-path="url(#i)">
+                    <circle cx="13.87" cy="-185.62" r="185.63" fill="url(#j)"></circle>
+                </g>
+                </svg>
+            </a>
+            <a href=""><svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="512" height="512" id="linkedin">
+                <switch>
+                    <g>
+                    <path fill="#0A7BBA" d="M506 256.879c0 138.066-111.934 250-250 250-138.067 0-250-111.934-250-250 0-138.067 111.933-250 250-250 138.066 0 250 111.933 250 250zm0 0"></path>
+                    <path fill="#F2F2F2" d="M405.36 276.985v103.076h-59.753v-96.157c0-24.153-8.617-40.647-30.269-40.647-16.493 0-26.308 11.119-30.638 21.869-1.588 3.83-1.98 9.161-1.98 14.558v100.378h-59.774s.805-162.873 0-179.734h59.774v25.478c-.108.196-.282.389-.392.585h.392v-.585c7.943-12.227 22.108-29.702 53.856-29.702 39.321 0 68.784 25.698 68.784 80.881zM160.452 113.698c-20.455 0-33.815 13.426-33.815 31.052 0 17.255 12.969 31.049 33.032 31.049h.37c20.846 0 33.815-13.793 33.815-31.049-.392-17.625-12.969-31.052-33.402-31.052zm-30.268 266.364h59.731V200.328h-59.731v179.734zm0 0"></path>
+                    </g>
+                </switch>
+                </svg>
+            </a>
+            <a href="">
+                <svg xmlns="http://www.w3.org/2000/svg" width="2500" height="2500" viewBox="126.444 2.281 589 589" id="twitter">
+                <circle cx="420.944" cy="296.781" r="294.5" fill="#2daae1"></circle>
+                <path fill="#fff" d="M609.773 179.634c-13.891 6.164-28.811 10.331-44.498 12.204 16.01-9.587 28.275-24.779 34.066-42.86a154.78 154.78 0 0 1-49.209 18.801c-14.125-15.056-34.267-24.456-56.551-24.456-42.773 0-77.462 34.675-77.462 77.473 0 6.064.683 11.98 1.996 17.66-64.389-3.236-121.474-34.079-159.684-80.945-6.672 11.446-10.491 24.754-10.491 38.953 0 26.875 13.679 50.587 34.464 64.477a77.122 77.122 0 0 1-35.097-9.686v.979c0 37.54 26.701 68.842 62.145 75.961-6.511 1.784-13.344 2.716-20.413 2.716-4.998 0-9.847-.473-14.584-1.364 9.859 30.769 38.471 53.166 72.363 53.799-26.515 20.785-59.925 33.175-96.212 33.175-6.25 0-12.427-.373-18.491-1.104 34.291 21.988 75.006 34.824 118.759 34.824 142.496 0 220.428-118.052 220.428-220.428 0-3.361-.074-6.697-.236-10.021a157.855 157.855 0 0 0 38.707-40.158z"></path>
+                </svg>
+            </a>
+        </div>
+        <div class="container footer__container">
+            <article>
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="">Art</a></li>
+                    <li><a href="">Wild Life</a></li>
+                    <li><a href="">Travil</a></li>
+                    <li><a href="">Science & Technology</a></li>
+                    <li><a href="">Food</a></li>
+                    <li><a href="">Music</a></li>
+                </ul>
+            </article>
+            <article>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="">Online Support</a></li>
+                    <li><a href="">Call Numbers</a></li>
+                    <li><a href="">Emails</a></li>
+                    <li><a href="">Social Support</a></li>
+                    <li><a href="">Location</a></li>
+                </ul>
+            </article>
+            <article>
+                <h4>Blog</h4>
+                <ul>
+                    <li><a href="">Safity</a></li>
+                    <li><a href="">Repair</a></li>
+                    <li><a href="">Recent</a></li>
+                    <li><a href="">popular</a></li>
+                    <li><a href="">Categories</a></li>
+                </ul>
+            </article>
+            <article>
+                <h4>Permalinks</h4>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </article>
+        </div>
+        <div class="footer__copyright">
+            <small>Copyright &copy; EGETOR</small>
+        </div>
+    </footer>
+
+</body>
+</html>
